@@ -63,3 +63,11 @@ Before pushing for release, run the portfolio factory verifier once with `--skip
 - `vercel.json` sets `next build` as the build command. `.vercelignore` is a whitelist: source, public assets and the seed.
 - The Vercel Git connection is persistent. Use it for subsequent releases without local Vercel authentication or source uploads. Keep `seed/*-wal` and `seed/*-shm` out of Git.
 - Verify a deployment with cookie-less requests: `/`, `/creator-scout`, `/plan`, `/market-research` return 200, `/api/workspace` reports actor role `Viewer`, and no e-mail address appears in any response. Confirm the AI routes reject visitor calls and the rendered screens contain no internal assessment labels or disclosures. If a release is staged, run these checks on the staged URL before promoting the same deployment.
+
+
+## Store-metric Overview rules (2026-12-22)
+
+- Google Play publishes installs only as tiers. `5M+` means 5,000,000 to 9,999,999; the next tier is `10M+`. A tier is a range floor, never a target: do not put a tier, or the next tier, on a progress axis or in a Target label.
+- Overview top-row install numbers come from `public/data/growth-store-trend.json` (Chrome-Stats estimate, checked 2026-12-22: 5,794,526 installs; daily series 12-15..12-22; target 6M = +3.5%, about 2027-03-08 at 19,429 installs per week). Google Play's own tier `5M+` stays visible as the bar's left label; the competitor benchmark card keeps the official tier.
+- KPI card slide 1 must keep `GrowthGoalChart` (series + target line), same as the factory template. Do not replace it with a bare bar: the factory verifier fails `Overview KPI slide keeps the goal chart` when the chart is missing or a tier is typed into a Target.
+- To refresh the number, edit only the JSON (`installs`, `series[]`, `target.*`) and keep `sourceUrl` and `checkedAt` current.
