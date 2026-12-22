@@ -44,7 +44,7 @@ Read-only growth workspace built as a portfolio for the **Thermer - Product Grow
 ## Scope
 
 - Work inside this repository only. Do not modify sibling portfolio projects, the shared factory template or another project's port.
-- Do not deploy unless asked. A deployment is a push to `main`; Vercel builds it automatically. Builds run one at a time.
+- Deploy on request through the existing GitHub integration. Push the reviewed commit to `main` once. Vercel builds that commit. Use its Deployments page to follow the build and keep the last working deployment available for rollback.
 
 ## Commands
 
@@ -54,12 +54,12 @@ node node_modules\typescript\bin\tsc --noEmit -p tsconfig.json            # type
 node scripts/public-seed.mjs                                             # refresh the public seed
 ```
 
-Before shipping: typecheck, the portfolio factory verify (design hash, typecheck, production build, HTTP smoke) and a browser check of Overview, Reviews, Creator Scout, Growth Research and Plan in English and Korean.
+Before pushing for release, run the portfolio factory verifier once with `--skip-build` for type checking, design checks and HTTP smoke tests. Reuse its passing result for the same source and seed. Check Overview, Reviews, Creator Scout, Growth Research and Plan in English and Korean. Vercel runs the production build from the pushed source with the project environment and its build cache.
 
 ## Deployment facts (names only, no values)
 
 - Vercel project `thermer-intelligence` (team `issuezipkr-1873s-projects`), GitHub `Flow4Work/thermer-intelligence` (public), production domain `https://thermer-intelligence.vercel.app`.
 - Production environment: `INTEL_PUBLIC_DEMO=1`, `INTEL_DB=/tmp/workspace.sqlite`, `INTEL_BUILD_DIR=.next`. Set in Vercel only, never in the repository.
 - `vercel.json` sets `next build` as the build command. `.vercelignore` is a whitelist: source, public assets and the seed.
-- Pitfalls: a project name over 35 characters truncates the default domain; linking Git does not start the first build (push a commit); `seed/*-wal` and `seed/*-shm` must never be committed.
-- Verify a deployment with cookie-less requests: `/`, `/creator-scout`, `/plan`, `/market-research` return 200, `/api/workspace` reports actor role `Viewer`, and no e-mail address appears in any response.
+- The Vercel Git connection is persistent. Use it for subsequent releases without local Vercel authentication or source uploads. Keep `seed/*-wal` and `seed/*-shm` out of Git.
+- Verify a deployment with cookie-less requests: `/`, `/creator-scout`, `/plan`, `/market-research` return 200, `/api/workspace` reports actor role `Viewer`, and no e-mail address appears in any response. Confirm the AI routes reject visitor calls and the rendered screens contain no internal assessment labels or disclosures. If a release is staged, run these checks on the staged URL before promoting the same deployment.
