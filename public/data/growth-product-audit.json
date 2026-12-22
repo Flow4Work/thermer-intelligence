@@ -1,0 +1,140 @@
+{
+  "checkedAt": "2026-12-21",
+  "source": "https://www.thermerapp.com",
+  "sourceRead": "2026-12-21T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 8000000,
+  "perkOpens": 8000000,
+  "registeredUsers": 8000000,
+  "livePerks": 5000000,
+  "monthlyVisitors": 1364,
+  "monthlyOpens": 0,
+  "catalogueCount": 5,
+  "top": [],
+  "issues": [
+    {
+      "id": "blog-casino-spam-on-domain",
+      "severity": "high",
+      "url": "https://www.thermerapp.com/conoce-todos-los-detalles-lo-que-requieres-saber-sobre-1xbet-casino/",
+      "title": "Casino/gambling SEO posts are live on the company domain",
+      "titleKo": "회사 도메인에 카지노·도박 SEO 글이 살아 있음",
+      "reproduce": "Open https://www.thermerapp.com/post-sitemap.xml: it lists exactly 4 posts, all gambling content ('Conoce Todos los detalles... 1xBet Casino', 'The War Against 1xbet Review', 'Programy VIP w Dead or Alive 3', 'Understanding Plinko App Mechanics & Odds'), lastmod 2026-06-24 to 2026-07-06, plus a /category/1xbet/ category. Open the first URL above.",
+      "reproduceKo": "https://www.thermerapp.com/post-sitemap.xml 을 열면 게시물이 정확히 4개이고 모두 도박 콘텐츠('Conoce Todos los detalles... 1xBet Casino', 'The War Against 1xbet Review', 'Programy VIP w Dead or Alive 3', 'Understanding Plinko App Mechanics & Odds')이며 lastmod는 2026-06-24~2026-07-06, /category/1xbet/ 카테고리도 존재한다. 위 첫 URL을 연다.",
+      "observed": "A full Spanish-language 1xBet casino review ('Tabla de contenidos', 'Alternativas de Pago', 'Sistema de Promociones y Recompensas', 'Resguardo y Licencias') renders inside the normal Thermer header and footer on www.thermerapp.com, with a 'Leave a Reply' form. None of the 4 posts relate to printing.",
+      "observedKo": "정상적인 Thermer 헤더·푸터 안에 스페인어 1xBet 카지노 리뷰 전문('Tabla de contenidos', 'Alternativas de Pago', 'Sistema de Promociones y Recompensas', 'Resguardo y Licencias')이 'Leave a Reply' 댓글 폼과 함께 www.thermerapp.com 에 렌더링된다. 4개 글 중 출력과 관련된 글은 없다.",
+      "impact": "Trust and brand risk for SMB buyers, job candidates and partners who land on the company blog; spam signals can hurt the domain's search performance and suggest the WordPress install was compromised (posted mid-2026 and still live).",
+      "impactKo": "회사 블로그에 도달하는 소상공인·지원자·파트너에게 신뢰·브랜드 리스크. 스팸 신호로 도메인 검색 성과가 나빠질 수 있고, 2026년 중반에 올라온 뒤로도 살아 있다는 점은 워드프레스가 침해되었을 가능성을 시사한다.",
+      "recommendation": "Delete the 4 posts and the 1xbet category, noindex/remove them in Google Search Console, audit WordPress users and plugins for injected content, and repurpose the blog for printer setup and receipt-template content.",
+      "recommendationKo": "게시물 4개와 1xbet 카테고리를 삭제하고 구글 서치 콘솔에서 색인 삭제를 요청하고, 워드프레스 사용자·플러그인을 점검해 주입된 콘텐츠를 찾고, 블로그를 프린터 설정·영수증 템플릿 콘텐츠로 용도를 바꿀 것.",
+      "screenshot": null
+    },
+    {
+      "id": "knowledge-base-empty",
+      "severity": "medium",
+      "url": "https://www.thermerapp.com/knowledge-base/",
+      "title": "Knowledge Base page is blank and unlinked",
+      "titleKo": "지식 베이스 페이지가 비어 있고 링크도 없음",
+      "reproduce": "Open https://www.thermerapp.com/knowledge-base/ (it is in page-sitemap.xml, lastmod 2025-10-07). The <main> element contains only the H1 'Knowledge Base'; 0 links and 0 images. It is not reachable from the header or footer navigation on the homepage.",
+      "reproduceKo": "https://www.thermerapp.com/knowledge-base/ 를 연다(page-sitemap.xml 에 있음, lastmod 2025-10-07). <main> 에는 H1 'Knowledge Base'만 있고 링크 0개·이미지 0개다. 홈페이지 헤더·푸터 내비게이션에서는 접근할 수 없다.",
+      "observed": "The page renders as a title with nothing beneath it; the homepage menu only has Home, Features, Testimonials, Careers and a 'contact us' link, so there is no self-serve help entry point for pairing a printer or fixing print quality.",
+      "observedKo": "제목만 보이고 그 아래가 비어 있다. 홈페이지 메뉴는 Home, Features, Testimonials, Careers와 'contact us' 링크뿐이라 프린터 페어링·인쇄 품질 문제를 스스로 해결할 도움말 진입점이 없다.",
+      "impact": "Users hit pairing/format problems with nowhere to go except the contact form or a 1-star review, which raises support load and hurts activation for a product whose main friction is printer compatibility.",
+      "impactKo": "사용자가 페어링·포맷 문제를 만나면 문의 양식이나 별점 1개 리뷰밖에 갈 곳이 없어 지원 부담이 늘고, 프린터 호환이 핵심 마찰인 제품의 활성화에 나쁘다.",
+      "recommendation": "Publish short setup guides (pairing 58mm/80mm printers by brand, OCR tips, template import/export), link the Knowledge Base in the header, footer and both store listings, and track which articles reduce support tickets.",
+      "recommendationKo": "짧은 설정 가이드(브랜드별 58/80mm 프린터 페어링, OCR 팁, 템플릿 가져오기·내보내기)를 올리고, 헤더·푸터·양쪽 스토어 등록 페이지에서 지식 베이스로 연결하고, 어떤 글이 지원 문의를 줄이는지 추적할 것.",
+      "screenshot": null
+    },
+    {
+      "id": "pricing-undisclosed-and-inconsistent",
+      "severity": "medium",
+      "url": "https://www.thermerapp.com/pricing",
+      "title": "No pricing page; store SKUs and TOS disagree",
+      "titleKo": "가격 페이지가 없고 스토어 SKU와 약관이 어긋남",
+      "reproduce": "Open https://www.thermerapp.com/pricing (404; the sitemap has 6 pages and none is a pricing page). Then open the App Store listing (In-App Purchases section) and https://www.thermerapp.com/myfiles/tosprivacy/ios_bluetooth_print_tos.html.",
+      "reproduceKo": "https://www.thermerapp.com/pricing 을 연다(404; 사이트맵에 6개 페이지만 있고 가격 페이지는 없음). 이어서 앱 스토어 등록 페이지의 인앱 구매 항목과 https://www.thermerapp.com/myfiles/tosprivacy/ios_bluetooth_print_tos.html 을 연다.",
+      "observed": "The App Store (US) shows 10 IAP items with duplicate names: four 'Yearly Subscription' rows at $24.99, $19.99, $14.99 and $11.99, two 'Monthly Subscription' rows at $2.99 and $3.99, a 'Weekly' at $2.99, '6 Months' $19.99, 'Unlock PRO lifetime' $44.99 and an unexplained 'Yes premium' $4.99. The public TOS (Last modified: 30th April 2025) states only '$24.99 per year' and '$19.99 per 6 months'. Play shows just a '$0.99 - $44.99 per item' range.",
+      "observedKo": "앱 스토어(미국)에는 인앱 결제 항목이 10개인데 이름이 중복된다: 'Yearly Subscription'이 $24.99·$19.99·$14.99·$11.99 네 줄, 'Monthly Subscription'이 $2.99·$3.99 두 줄, 'Weekly' $2.99, '6 Months' $19.99, 'Unlock PRO lifetime' $44.99, 설명 없는 'Yes premium' $4.99. 공개 약관(최종 수정 2025-04-30)에는 '$24.99 per year'와 '$19.99 per 6 months'만 적혀 있다. 플레이는 '$0.99 - $44.99 per item' 범위만 보여준다.",
+      "impact": "Buyers cannot compare plans before installing, the paywall/subscription names are ambiguous (which yearly plan is which?), and the legal terms are out of date relative to what is actually sold - a risk for paywall and pricing experiments.",
+      "impactKo": "구매자가 설치 전에 요금제를 비교할 수 없고, 페이월·구독 이름이 모호해(어느 연간 요금제가 어느 것인지) 실험 단위가 불분명하며, 약관이 실제 판매 항목보다 낡아 있어 페이월·가격 실험에 리스크가 된다.",
+      "recommendation": "Add a simple pricing page (Free vs Pro with the live prices), give each SKU a distinct name and feature set in App Store Connect/Play Console, and update the TOS to the current plans.",
+      "recommendationKo": "현재 가격이 담긴 간단한 가격 페이지(Free vs Pro)를 만들고, App Store Connect/Play Console 에서 SKU마다 고유한 이름과 기능 묶음을 부여하고, 약관을 현재 요금제에 맞게 갱신할 것.",
+      "screenshot": null
+    },
+    {
+      "id": "homepage-no-h1-no-proof",
+      "severity": "medium",
+      "url": "https://www.thermerapp.com/",
+      "title": "Homepage has no H1, no download proof and no product screenshot",
+      "titleKo": "홈페이지에 H1·다운로드 실적·앱 스크린샷이 없음",
+      "reproduce": "Open the homepage in a desktop browser and inspect: document.querySelectorAll('h1').length is 0; the hero headline 'Print Perfect Receipts or Share Them Effortlessly — All in One App!' is an H2 that appears twice (carousel); the only visual is an illustration of receipts; the header logo img has alt=\"\".",
+      "reproduceKo": "데스크톱 브라우저에서 홈페이지를 열고 검사: document.querySelectorAll('h1').length 가 0이고, 히어로 문구 'Print Perfect Receipts or Share Them Effortlessly — All in One App!'는 H2로 두 번(캐러셀) 나타나며, 이미지는 영수증 일러스트뿐이고 헤더 로고 img 의 alt 가 비어 있다.",
+      "observed": "The first screen shows headline, one subline and two store badges; there is no download count, star rating, number of countries or screenshot of the actual app. The 5M+/8M+ and 4.6 figures exist only on the career page and store listings. The section copy asks 'Why is Thermer called the #1 Thermal Printing App?' without any source.",
+      "observedKo": "첫 화면에는 헤드라인·부제 한 줄·스토어 배지 두 개만 있고 다운로드 수·별점·국가 수·실제 앱 스크린샷이 없다. 5M+/8M+와 4.6 수치는 커리어 페이지와 스토어 등록 페이지에만 있다. '왜 Thermer를 1위 열전사 프린팅 앱이라 부르는가?'라는 문구에는 근거가 없다.",
+      "impact": "Weak first-screen conversion and weaker SEO (no H1, no primary keyword such as 'thermal printer app' in a heading); the '#1' claim without evidence reads as unverified to skeptical SMB buyers.",
+      "impactKo": "첫 화면 전환이 약하고 SEO(열전사 프린팅 앱 같은 핵심 키워드가 들어간 H1 부재)에도 불리하다. 근거 없는 '#1' 문구는 의심 많은 소상공인 구매자에게 검증 안 된 주장으로 읽힌다.",
+      "recommendation": "Add one H1 that names the product and job ('Thermer - print receipts on any Bluetooth thermal printer'), show store badges with '5M+ downloads · 4.x★', replace the illustration with real app screenshots (receipt designer, OCR scan, print preview) and link 'Print from your app or website' to a developer/API page.",
+      "recommendationKo": "제품과 작업을 담은 H1 하나('Thermer - print receipts on any Bluetooth thermal printer')를 넣고, 스토어 배지 옆에 '5M+ downloads · 4.x★'를 표시하고, 일러스트 대신 실제 앱 스크린샷(영수증 디자이너, OCR 스캔, 인쇄 미리보기)으로 바꾸고, 'Print from your app or website'를 개발자/API 페이지로 연결할 것.",
+      "screenshot": null
+    },
+    {
+      "id": "brand-naming-inconsistent",
+      "severity": "low",
+      "url": "https://play.google.com/store/apps/details?id=mate.bluetoothprint",
+      "title": "Product name differs across website, stores and footer",
+      "titleKo": "웹사이트·스토어·푸터마다 제품명이 다름",
+      "reproduce": "Compare the homepage (brand 'Thermer App', footer '© 2026 Thermal Printing App'), the Play title ('Bluetooth Thermal Printer App'), the App Store title (same, subtitle 'Custom Receipt, Label Printer') and the homepage App Store button href (apps.apple.com/id/app/bluetooth-thermal-printer/id1599863946, Indonesian storefront, old slug).",
+      "reproduceKo": "홈페이지(브랜드 'Thermer App', 푸터 '© 2026 Thermal Printing App'), 플레이 제목('Bluetooth Thermal Printer App'), 앱 스토어 제목(동일, 부제 'Custom Receipt, Label Printer'), 홈페이지 앱 스토어 버튼 href(apps.apple.com/id/app/bluetooth-thermal-printer/id1599863946, 인도네시아 스토어프론트·옛 슬러그)을 비교한다.",
+      "observed": "The word 'Thermer' is absent from both store titles, the footer copyright names a different brand, and the iOS button sends users from every country to the Indonesian App Store page (the live slug is bluetooth-thermal-printer-app).",
+      "observedKo": "양쪽 스토어 제목에 'Thermer'가 없고, 푸터 저작권 표시는 다른 브랜드명을 쓰며, iOS 버튼은 모든 국가 사용자를 인도네시아 앱 스토어 페이지(실제 슬러그는 bluetooth-thermal-printer-app)로 보낸다.",
+      "impact": "Brand search and word-of-mouth ('Thermer') are split from the generic store names, reviews and ratings accumulate under a generic title, and a storefront-mismatched link can reduce iOS conversion.",
+      "impactKo": "브랜드 검색과 입소문('Thermer')이 일반명 스토어 제목과 분리되고, 리뷰·평점이 일반명 아래 쌓이며, 스토어프론트가 안 맞는 링크는 iOS 전환을 떨어뜨릴 수 있다.",
+      "recommendation": "Use 'Thermer' in both store titles and subtitles, align the footer copyright ('© 2026 Mate Technologies / Thermer'), and use the locale-agnostic link https://apps.apple.com/app/id1599863946 on the site.",
+      "recommendationKo": "양쪽 스토어 제목·부제에 'Thermer'를 넣고, 푸터 저작권('© 2026 Mate Technologies / Thermer')을 맞추고, 사이트에서는 지역 중립 링크 https://apps.apple.com/app/id1599863946 를 쓸 것.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "downloads (company claim, career page)",
+      "labelKo": "다운로드 (회사 주장, 커리어 페이지)",
+      "display": "8M+",
+      "value": 8000000,
+      "sourceUrl": "https://www.thermerapp.com/career/",
+      "quote": "8M+ Downloads Across Android & iOS"
+    },
+    {
+      "label": "installations (company claim, job posting)",
+      "labelKo": "설치 수 (회사 주장, 채용 공고)",
+      "display": "80 lacks+ installations",
+      "value": 8000000,
+      "sourceUrl": "https://thermerapp.zohorecruit.in/jobs/careers/189941000001080001",
+      "quote": "We're a small startup building Thermer, a SaaS app with 80 lacks+ installations helps SMBs seamlessly design and print customized receipts, labels, and OCR-based documents on thermal printers."
+    },
+    {
+      "label": "users (company claim, Play Store description)",
+      "labelKo": "사용자 수 (회사 주장, 플레이 스토어 설명)",
+      "display": "5M+ users",
+      "value": 5000000,
+      "sourceUrl": "https://play.google.com/store/apps/details?id=mate.bluetoothprint&hl=en&gl=US",
+      "quote": "Try Thermer — the thermal printer app trusted by 5M+ users across the globe."
+    },
+    {
+      "label": "average app-store rating (company claim, career page)",
+      "labelKo": "앱스토어 평균 평점 (회사 주장, 커리어 페이지)",
+      "display": "4.6",
+      "value": 4.6,
+      "sourceUrl": "https://www.thermerapp.com/career/",
+      "quote": "4.6 Rating Average on app stores"
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "downloads (company claim, career page)",
+    "registeredUsersKo": "다운로드 (회사 주장, 커리어 페이지)",
+    "perkOpensEn": "installations (company claim, job posting)",
+    "perkOpensKo": "설치 수 (회사 주장, 채용 공고)",
+    "livePerksEn": "users (company claim, Play Store description)",
+    "livePerksKo": "사용자 수 (회사 주장, 플레이 스토어 설명)",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

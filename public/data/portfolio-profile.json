@@ -1,0 +1,21 @@
+{
+  "brand": "Thermer",
+  "domain": "thermerapp.com",
+  "markets": [
+    "US",
+    "EU"
+  ],
+  "jobRole": "Product Growth Lead (Mobile App | User Research | AARRR | Experimentation)",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-21T17:50:44.254Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

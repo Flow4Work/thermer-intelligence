@@ -1,0 +1,47 @@
+/* Creator Scout: "Why this score" column (one line, never wraps) and the score breakdown in the profile dialog.
+   Loaded after globals.css; selectors carry table.kol-v2-table so they win over the nth-last-child widths there. */
+
+/* Column plan: Creator and Country stay, then Category → Followers → Average views → Score are pulled left
+   and narrowed so the free width goes to the one-line reason column. */
+table.kol-v2-table th.kol-col-creator{width:180px}
+table.kol-v2-table th.kol-col-country{width:9.6%}
+table.kol-v2-table th.kol-col-category{width:14.2%}
+table.kol-v2-table th.kol-col-subs{width:7.5%}
+table.kol-v2-table th.kol-col-avg{width:9.5%}
+table.kol-v2-table th.kol-col-score{width:11.7%}
+table.kol-v2-table th.kol-col-why{width:auto}
+table.kol-v2-table th.kol-col-last{width:176px}
+table.kol-v2-table th.kol-col-creator,
+table.kol-v2-table th.kol-col-country,
+table.kol-v2-table th.kol-col-category,
+table.kol-v2-table th.kol-col-subs,
+table.kol-v2-table th.kol-col-avg,
+table.kol-v2-table th.kol-col-score,
+table.kol-v2-table th.kol-col-why{padding-inline:10px}
+table.kol-v2-table th.kol-col-subs .kol-sort-button,
+table.kol-v2-table th.kol-col-avg .kol-sort-button,
+table.kol-v2-table th.kol-col-score .kol-sort-button{gap:4px}
+table.kol-v2-table td.kol-category-cell{max-width:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+table.kol-v2-table td.kol-category-cell .kol-category{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+table.kol-v2-table td.kol-why-cell{max-width:none;padding-inline:10px}
+table.kol-v2-table th.kol-col-why{overflow:hidden;text-overflow:ellipsis}
+
+.kol-why{display:flex;align-items:center;min-width:0;white-space:nowrap;overflow:hidden}
+.kol-why-text{display:block;min-width:0;font-size:12px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted-foreground,var(--muted,#888))}
+.kol-why-fallback .kol-why-text{color:inherit}
+.kol-score-curated{margin-left:5px;font-size:10px;font-weight:500;letter-spacing:.01em;text-transform:uppercase;opacity:.5;cursor:help}
+
+/* Profile dialog */
+.kol-profile-dialog .overlay-body{overflow:auto}
+.kol-profile-why-line{display:flex;align-items:center;gap:7px;margin:0 0 10px;font-size:13px;line-height:1.45;white-space:nowrap;overflow:hidden}
+.kol-why-curated{flex:none;font-size:10px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;padding:1px 5px;border-radius:4px;border:1px solid var(--border,#444);opacity:.75}
+.kol-profile-why-text{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.kol-profile-why .kol-breakdown{gap:6px;margin:0 0 10px}
+.kol-profile-why .kol-breakdown>div{grid-template-columns:minmax(0,1.45fr) minmax(0,2fr) 44px}
+.kol-profile-why .kol-breakdown>div>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kol-profile-why .kol-bar i{background:var(--accent,#8b80b9)}
+.kol-profile-notes{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.kol-profile-notes li{display:flex;gap:7px;min-width:0;font-size:11.5px;line-height:1.45;white-space:nowrap}
+.kol-profile-notes li b{flex:none;font-weight:600;min-width:132px;overflow:hidden;text-overflow:ellipsis}
+.kol-profile-notes li span{min-width:0;overflow:hidden;text-overflow:ellipsis;opacity:.78}
+.kol-profile-model{margin:10px 0 0;font-size:11.5px;line-height:1.45;opacity:.65}

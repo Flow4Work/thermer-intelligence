@@ -1,0 +1,701 @@
+{
+  "checkedAt": "2026-12-21",
+  "contentPages": [
+    [
+      "Home - Print Perfect Receipts or Share Them Effortlessly",
+      "홈 - 완벽한 영수증 출력과 공유를 한 앱에서",
+      "https://www.thermerapp.com/"
+    ],
+    [
+      "Careers at Mate Technologies",
+      "Mate Technologies 커리어",
+      "https://www.thermerapp.com/career/"
+    ],
+    [
+      "Job Openings",
+      "채용 공고 목록",
+      "https://www.thermerapp.com/job-openings/"
+    ],
+    [
+      "Product Growth Lead (Mobile app | User Persona | AARRR experiments) - on-site job page",
+      "Product Growth Lead 공고 (사이트 내 상세 페이지)",
+      "https://www.thermerapp.com/jobs/product-growth-lead-mobile-app-user-persona-aarrr-experiments/"
+    ],
+    [
+      "Contact - business enquiries form",
+      "문의하기 - 비즈니스 문의 양식",
+      "https://www.thermerapp.com/contact-us/"
+    ],
+    [
+      "Knowledge Base (empty)",
+      "지식 베이스 (빈 페이지)",
+      "https://www.thermerapp.com/knowledge-base/"
+    ],
+    [
+      "Google Play listing - Bluetooth Thermal Printer App",
+      "구글 플레이 스토어 등록 페이지",
+      "https://play.google.com/store/apps/details?id=mate.bluetoothprint"
+    ],
+    [
+      "App Store listing - Bluetooth Thermal Printer App",
+      "앱 스토어 등록 페이지",
+      "https://apps.apple.com/us/app/bluetooth-thermal-printer-app/id1599863946"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "NokoPrint - Print from Phone",
+      "price": "$0.99–$30.00",
+      "free": [
+        "NokoPrint LLC thermal/label printing app on Google Play: 10M+ installs, 4.4★ (307K reviews) · contains ads · IAP $0.99 - $30.00 · updated Dec 9, 2026.",
+        "NokoPrint LLC의 구글 플레이 열전사·라벨 인쇄 앱. 설치 10M+, 평점 4.4★(리뷰 307K건) · 광고 포함 · 인앱 결제 $0.99 - $30.00 · 최종 업데이트 Dec 9, 2026."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.nokoprint",
+      "note": [
+        "NokoPrint LLC thermal/label printing app on Google Play: 10M+ installs, 4.4★ (307K reviews) · contains ads · IAP $0.99 - $30.00 · updated Dec 9, 2026.",
+        "NokoPrint LLC의 구글 플레이 열전사·라벨 인쇄 앱. 설치 10M+, 평점 4.4★(리뷰 307K건) · 광고 포함 · 인앱 결제 $0.99 - $30.00 · 최종 업데이트 Dec 9, 2026."
+      ]
+    },
+    {
+      "name": "PrinterShare Mobile Print",
+      "price": "$6.99–$9.99",
+      "free": [
+        "General mobile printing app (Mobile Dynamix) that prints photos, documents, bills and invoices from Android/iOS to nearby WiFi/Bluetooth/USB printers and to remote printers; 10M+ Play installs, 4.1 (198K reviews), IAP $6.99-$9.99. Adjacent rather than thermal-only, but it appears in Play searches for POS/thermal printing and targets the same SMB receipt/bill printing need.",
+        "범용 모바일 출력 앱(Mobile Dynamix)으로 안드로이드·iOS에서 사진·문서·청구서·인보이스를 근처 WiFi/Bluetooth/USB 프린터와 원격 프린터로 출력. 플레이 1,000만+ 설치, 4.1점(19.8만 리뷰), 인앱 $6.99-$9.99. 열전사 전용은 아니지만 POS/열전사 출력 검색에 노출되고 같은 소상공인 영수증·청구서 출력 수요를 겨냥함."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.printershare.net/pricing.php",
+      "note": [
+        "General mobile printing app (Mobile Dynamix) that prints photos, documents, bills and invoices from Android/iOS to nearby WiFi/Bluetooth/USB printers and to remote printers; 10M+ Play installs, 4.1 (198K reviews), IAP $6.99-$9.99. Adjacent rather than thermal-only, but it appears in Play searches for POS/thermal printing and targets the same SMB receipt/bill printing need.",
+        "범용 모바일 출력 앱(Mobile Dynamix)으로 안드로이드·iOS에서 사진·문서·청구서·인보이스를 근처 WiFi/Bluetooth/USB 프린터와 원격 프린터로 출력. 플레이 1,000만+ 설치, 4.1점(19.8만 리뷰), 인앱 $6.99-$9.99. 열전사 전용은 아니지만 POS/열전사 출력 검색에 노출되고 같은 소상공인 영수증·청구서 출력 수요를 겨냥함."
+      ]
+    },
+    {
+      "name": "Fun Print",
+      "price": "$0.05–$89.99",
+      "free": [
+        "yintibao thermal/label printing app on Google Play: 10M+ installs, 3.8★ (19.2K reviews) · IAP $0.05 - $89.99 · updated Dec 15, 2026.",
+        "yintibao의 구글 플레이 열전사·라벨 인쇄 앱. 설치 10M+, 평점 3.8★(리뷰 19.2K건) · 인앱 결제 $0.05 - $89.99 · 최종 업데이트 Dec 15, 2026."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.fun.mxw",
+      "note": [
+        "yintibao thermal/label printing app on Google Play: 10M+ installs, 3.8★ (19.2K reviews) · IAP $0.05 - $89.99 · updated Dec 15, 2026.",
+        "yintibao의 구글 플레이 열전사·라벨 인쇄 앱. 설치 10M+, 평점 3.8★(리뷰 19.2K건) · 인앱 결제 $0.05 - $89.99 · 최종 업데이트 Dec 15, 2026."
+      ]
+    },
+    {
+      "name": "RawBT",
+      "price": "$0.99–$29.99",
+      "free": [
+        "Android print service (raw-over-Bluetooth) for ESC/POS thermal printers by 402D, TOO (Russia); 5M+ Play installs, 3.9 (11.7K reviews), IAP $0.99-$29.99, last updated Apr 26, 2025. Google lists it as a similar app to Thermer and a Thermer reviewer mentions switching to RawBT.",
+        "402D, TOO(러시아)의 ESC/POS 열전사 프린터용 안드로이드 프린트 서비스. 플레이 500만+ 설치, 3.9점(1.17만 리뷰), 인앱 $0.99-$29.99, 마지막 업데이트 2025-04-26. 구글이 Thermer의 유사 앱으로 표시하고 Thermer 리뷰에서도 RawBT로 갈아탔다는 글이 보임."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=ru.a402d.rawbtprinter&hl=en&gl=US",
+      "note": [
+        "Android print service (raw-over-Bluetooth) for ESC/POS thermal printers by 402D, TOO (Russia); 5M+ Play installs, 3.9 (11.7K reviews), IAP $0.99-$29.99, last updated Apr 26, 2025. Google lists it as a similar app to Thermer and a Thermer reviewer mentions switching to RawBT.",
+        "402D, TOO(러시아)의 ESC/POS 열전사 프린터용 안드로이드 프린트 서비스. 플레이 500만+ 설치, 3.9점(1.17만 리뷰), 인앱 $0.99-$29.99, 마지막 업데이트 2025-04-26. 구글이 Thermer의 유사 앱으로 표시하고 Thermer 리뷰에서도 RawBT로 갈아탔다는 글이 보임."
+      ]
+    },
+    {
+      "name": "NIIMBOT (NIIM app)",
+      "price": "$1.99–$999.99",
+      "free": [
+        "Label printer maker (Wuhan Jingchen Intelligent Label Technology) whose free NIIM app edits and prints labels over Bluetooth with NIIMBOT printers; 100K+ Play installs, 3.8 (1.37K reviews), no IAP. Hardware-bound but competes for the same small-business label-printing job.",
+        "라벨 프린터 제조사(Wuhan Jingchen Intelligent Label Technology)의 무료 NIIM 앱으로 NIIMBOT 프린터와 블루투스로 라벨 편집·출력. 플레이 10만+ 설치, 3.8점(1,370 리뷰), 인앱 결제 없음. 자사 하드웨어 전용이지만 소상공인 라벨 출력이라는 같은 작업을 두고 경쟁."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.niimbot.cxprinter&hl=en&gl=US",
+      "note": [
+        "Label printer maker (Wuhan Jingchen Intelligent Label Technology) whose free NIIM app edits and prints labels over Bluetooth with NIIMBOT printers; 100K+ Play installs, 3.8 (1.37K reviews), no IAP. Hardware-bound but competes for the same small-business label-printing job.",
+        "라벨 프린터 제조사(Wuhan Jingchen Intelligent Label Technology)의 무료 NIIM 앱으로 NIIMBOT 프린터와 블루투스로 라벨 편집·출력. 플레이 10만+ 설치, 3.8점(1,370 리뷰), 인앱 결제 없음. 자사 하드웨어 전용이지만 소상공인 라벨 출력이라는 같은 작업을 두고 경쟁."
+      ]
+    },
+    {
+      "name": "Brother iPrint&Label",
+      "price": "$0.79–$119.99",
+      "free": [
+        "Brother Industries, Ltd. thermal/label printing app on Google Play: 1M+ installs, 4.5★ (10.3K reviews) · IAP $0.79 - $119.99 · updated Dec 1, 2026.",
+        "Brother Industries, Ltd.의 구글 플레이 열전사·라벨 인쇄 앱. 설치 1M+, 평점 4.5★(리뷰 10.3K건) · 인앱 결제 $0.79 - $119.99 · 최종 업데이트 Dec 1, 2026."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.brother.ptouch.iprintandlabel",
+      "note": [
+        "Brother Industries, Ltd. thermal/label printing app on Google Play: 1M+ installs, 4.5★ (10.3K reviews) · IAP $0.79 - $119.99 · updated Dec 1, 2026.",
+        "Brother Industries, Ltd.의 구글 플레이 열전사·라벨 인쇄 앱. 설치 1M+, 평점 4.5★(리뷰 10.3K건) · 인앱 결제 $0.79 - $119.99 · 최종 업데이트 Dec 1, 2026."
+      ]
+    },
+    {
+      "name": "Simple Bluetooth Printer",
+      "price": "$0.49–$27.99",
+      "free": [
+        "Bluetooth/USB/WiFi thermal printer app for receipts, labels and invoices by Techpuram Technology (India); 1M+ Play installs, 3.6 (8.76K reviews), ads + IAP $0.49-$27.99. Its blog publishes 'Thermer vs Bluetooth-USB Printer Plus' and 'Thermer alternative' articles (EN/ID) and calls itself 'a free alternative to apps like Thermer and RawBT'.",
+        "Techpuram Technology(인도)의 블루투스/USB/WiFi 열전사 프린터 앱(영수증·라벨·인보이스). 플레이 100만+ 설치, 3.6점(8,760 리뷰), 광고+인앱 $0.49-$27.99. 블로그에서 'Thermer vs Bluetooth-USB Printer Plus', 'Thermer 대안' 글(영어·인도네시아어)을 올리며 'Thermer·RawBT의 무료 대안'을 자처함."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.iyaltamizh.bluetoothprint&hl=en&gl=US",
+      "note": [
+        "Bluetooth/USB/WiFi thermal printer app for receipts, labels and invoices by Techpuram Technology (India); 1M+ Play installs, 3.6 (8.76K reviews), ads + IAP $0.49-$27.99. Its blog publishes 'Thermer vs Bluetooth-USB Printer Plus' and 'Thermer alternative' articles (EN/ID) and calls itself 'a free alternative to apps like Thermer and RawBT'.",
+        "Techpuram Technology(인도)의 블루투스/USB/WiFi 열전사 프린터 앱(영수증·라벨·인보이스). 플레이 100만+ 설치, 3.6점(8,760 리뷰), 광고+인앱 $0.49-$27.99. 블로그에서 'Thermer vs Bluetooth-USB Printer Plus', 'Thermer 대안' 글(영어·인도네시아어)을 올리며 'Thermer·RawBT의 무료 대안'을 자처함."
+      ]
+    },
+    {
+      "name": "Print Master",
+      "price": "$0.49–$39.99",
+      "free": [
+        "ZHUHAI QUIN TECHNOLOGY CO.,LTD. thermal/label printing app on Google Play: 1M+ installs, 2.6★ (6.92K reviews) · IAP $0.49 - $39.99 · updated Dec 16, 2026.",
+        "ZHUHAI QUIN TECHNOLOGY CO.,LTD.의 구글 플레이 열전사·라벨 인쇄 앱. 설치 1M+, 평점 2.6★(리뷰 6.92K건) · 인앱 결제 $0.49 - $39.99 · 최종 업데이트 Dec 16, 2026."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.project.aimotech.printmaster",
+      "note": [
+        "ZHUHAI QUIN TECHNOLOGY CO.,LTD. thermal/label printing app on Google Play: 1M+ installs, 2.6★ (6.92K reviews) · IAP $0.49 - $39.99 · updated Dec 16, 2026.",
+        "ZHUHAI QUIN TECHNOLOGY CO.,LTD.의 구글 플레이 열전사·라벨 인쇄 앱. 설치 1M+, 평점 2.6★(리뷰 6.92K건) · 인앱 결제 $0.49 - $39.99 · 최종 업데이트 Dec 16, 2026."
+      ]
+    },
+    {
+      "name": "Labelnize",
+      "price": "$3.99–$45.99",
+      "free": [
+        "E-Z Ink Inc thermal/label printing app on Google Play: 500K+ installs, 4.9★ (30.6K reviews) · IAP $3.99 - $45.99 · updated Dec 16, 2026.",
+        "E-Z Ink Inc의 구글 플레이 열전사·라벨 인쇄 앱. 설치 500K+, 평점 4.9★(리뷰 30.6K건) · 인앱 결제 $3.99 - $45.99 · 최종 업데이트 Dec 16, 2026."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.labelnize.printer",
+      "note": [
+        "E-Z Ink Inc thermal/label printing app on Google Play: 500K+ installs, 4.9★ (30.6K reviews) · IAP $3.99 - $45.99 · updated Dec 16, 2026.",
+        "E-Z Ink Inc의 구글 플레이 열전사·라벨 인쇄 앱. 설치 500K+, 평점 4.9★(리뷰 30.6K건) · 인앱 결제 $3.99 - $45.99 · 최종 업데이트 Dec 16, 2026."
+      ]
+    },
+    {
+      "name": "OpenLabel (Steprint)",
+      "price": "$0.99–$29.99",
+      "free": [
+        "JieXin Intelligence thermal/label printing app on Google Play: 500K+ installs, 4.4★ (6.29K reviews) · IAP $0.99 - $29.99 · updated Oct 23, 2026.",
+        "JieXin Intelligence의 구글 플레이 열전사·라벨 인쇄 앱. 설치 500K+, 평점 4.4★(리뷰 6.29K건) · 인앱 결제 $0.99 - $29.99 · 최종 업데이트 Oct 23, 2026."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.jancsinn.label",
+      "note": [
+        "JieXin Intelligence thermal/label printing app on Google Play: 500K+ installs, 4.4★ (6.29K reviews) · IAP $0.99 - $29.99 · updated Oct 23, 2026.",
+        "JieXin Intelligence의 구글 플레이 열전사·라벨 인쇄 앱. 설치 500K+, 평점 4.4★(리뷰 6.29K건) · 인앱 결제 $0.99 - $29.99 · 최종 업데이트 Oct 23, 2026."
+      ]
+    },
+    {
+      "name": "ESCPOS Bluetooth Print Service",
+      "price": "$0.99–$29.99",
+      "free": [
+        "Looped Labs Pvt. Ltd. thermal/label printing app on Google Play: 500K+ installs, 4.3★ (1.56K reviews) · IAP $0.99 - $29.99 · updated Dec 20, 2026.",
+        "Looped Labs Pvt. Ltd.의 구글 플레이 열전사·라벨 인쇄 앱. 설치 500K+, 평점 4.3★(리뷰 1.56K건) · 인앱 결제 $0.99 - $29.99 · 최종 업데이트 Dec 20, 2026."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.loopedlabs.escposprintservice",
+      "note": [
+        "Looped Labs Pvt. Ltd. thermal/label printing app on Google Play: 500K+ installs, 4.3★ (1.56K reviews) · IAP $0.99 - $29.99 · updated Dec 20, 2026.",
+        "Looped Labs Pvt. Ltd.의 구글 플레이 열전사·라벨 인쇄 앱. 설치 500K+, 평점 4.3★(리뷰 1.56K건) · 인앱 결제 $0.99 - $29.99 · 최종 업데이트 Dec 20, 2026."
+      ]
+    },
+    {
+      "name": "FlashLabel Pro",
+      "price": "$4.49–$149.99",
+      "free": [
+        "Xiamen Print Future  Technology Co.Ltd. thermal/label printing app on Google Play: 100K+ installs, 4.8★ (8.91K reviews) · IAP $4.49 - $149.99 · updated Nov 24, 2026.",
+        "Xiamen Print Future  Technology Co.Ltd.의 구글 플레이 열전사·라벨 인쇄 앱. 설치 100K+, 평점 4.8★(리뷰 8.91K건) · 인앱 결제 $4.49 - $149.99 · 최종 업데이트 Nov 24, 2026."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.flashlabel.flashlabelpro",
+      "note": [
+        "Xiamen Print Future  Technology Co.Ltd. thermal/label printing app on Google Play: 100K+ installs, 4.8★ (8.91K reviews) · IAP $4.49 - $149.99 · updated Nov 24, 2026.",
+        "Xiamen Print Future  Technology Co.Ltd.의 구글 플레이 열전사·라벨 인쇄 앱. 설치 100K+, 평점 4.8★(리뷰 8.91K건) · 인앱 결제 $4.49 - $149.99 · 최종 업데이트 Nov 24, 2026."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "tussharmate/ios-thermer-custom-schema — \"Thermer Integration Guide\" (Swift, custom URL scheme thermer://)",
+        "tussharmate/ios-thermer-custom-schema — \"Thermer Integration Guide\" (Swift, custom URL scheme thermer://)"
+      ],
+      "url": "https://github.com/tussharmate/ios-thermer-custom-schema",
+      "note": [
+        "Public repo by the founder (Tushar Mate, the support contact in Play replies): README documents print-entry types (text, image, barcode, QR) for third-party iOS apps to open Thermer via a thermer:// URL; 14 stars, 3 forks, 4 open issues, last push 2024-01-01.",
+        "창업자(플레이 답변의 지원 연락처인 Tushar Mate)의 공개 저장소로, 서드파티 iOS 앱이 thermer:// URL로 Thermer를 여는 인쇄 항목 유형(텍스트·이미지·바코드·QR)을 문서화; 스타 14, 포크 3, 열린 이슈 4, 마지막 푸시 2024-01-01."
+      ]
+    },
+    {
+      "title": [
+        "Issue #2: image printing library in flutter for IOS.",
+        "Issue #2: image printing library in flutter for IOS."
+      ],
+      "url": "https://github.com/tussharmate/ios-thermer-custom-schema/issues/2",
+      "note": [
+        "Open issue on the official integration repo asking about an image-printing library for Flutter on iOS.",
+        "공식 연동 저장소에 올라온 미해결 이슈로, iOS에서 Flutter용 이미지 인쇄 라이브러리를 묻는 내용."
+      ]
+    },
+    {
+      "title": [
+        "Thermer - Thermal Printing App (official YouTube channel, @thermalprintingapp)",
+        "Thermer - Thermal Printing App (official YouTube channel, @thermalprintingapp)"
+      ],
+      "url": "https://www.youtube.com/@thermalprintingapp/videos",
+      "note": [
+        "Channel read on 2026-12-21: 258 subscribers, 22 videos; top video \"Print Fully Customized Receipt using Free App\" (310K views, 5 years ago), \"Print Bank Transfer Receipt on Thermal Printer using Thermer app\" (93K views, 3 years ago); latest upload \"Need custom receipts fast?\" (427 views, ~5 months ago).",
+        "2026-12-21 기준 채널: 구독자 258명, 동영상 22개. 최다 조회는 \"무료 앱으로 완전 커스텀 영수증 인쇄\"(31만 회, 5년 전), \"Thermer로 계좌이체 영수증 인쇄\"(9.3만 회, 3년 전), 최근 영상은 약 5개월 전 427회."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn - Mate Technologies (linked from site footer)",
+      "url": "https://in.linkedin.com/company/mate-technologies-software",
+      "kind": [
+        "Official company page",
+        "공식 회사 페이지"
+      ]
+    },
+    {
+      "name": "LinkedIn - Mate Technologies (second page)",
+      "url": "https://www.linkedin.com/company/mate-technologies-thermer",
+      "kind": [
+        "Official company page",
+        "공식 회사 페이지 (2번째)"
+      ]
+    },
+    {
+      "name": "YouTube - @thermalprintingapp (linked from site footer)",
+      "url": "https://www.youtube.com/@thermalprintingapp/videos",
+      "kind": [
+        "Official channel",
+        "공식 채널"
+      ]
+    },
+    {
+      "name": "Facebook (linked from site footer)",
+      "url": "https://www.facebook.com/profile.php?id=61550255608099",
+      "kind": [
+        "Official profile (unverified)",
+        "공식 프로필 (미확인)"
+      ]
+    },
+    {
+      "name": "Google Play developer page - Mate Technologies",
+      "url": "https://play.google.com/store/apps/dev?id=7294537196179274114",
+      "kind": [
+        "App store developer profile",
+        "앱스토어 개발자 프로필"
+      ]
+    },
+    {
+      "name": "App Store developer page - Mate Technologies",
+      "url": "https://apps.apple.com/us/developer/mate-technologies/id1585487836",
+      "kind": [
+        "App store developer profile",
+        "앱스토어 개발자 프로필"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Guided first-print checklist in onboarding",
+        "온보딩에 가이드형 첫 인쇄 체크리스트 도입"
+      ],
+      "body": [
+        "Google Play reviews describe the first print failing silently: “I click print, some image scrolls” and nothing prints with no error (2025-11-30), “No instructions anywhere, difficult to use” (2024-09-17), and an iOS user whose iPhone pairs with the printer but the app cannot find it (2026-02-01). The official YouTube channel’s top video is a receipt-printing walkthrough with 310K views, but it is about five years old and not linked in-app.",
+        "구글 플레이 리뷰에는 첫 인쇄가 조용히 실패하는 경험이 반복된다: “인쇄를 누르면 이미지가 지나가고 아무 일도 없다”(2025-11-30), “설명서가 어디에도 없고 쓰기 어렵다”(2024-09-17), 아이폰은 페어링됐는데 앱이 프린터를 못 찾는다는 iOS 후기(2026-02-01). 공식 유튜브 채널 최다 조회 영상(31만 회)이 영수증 인쇄 안내이지만 약 5년 전 영상이고 앱 내 링크가 없다."
+      ],
+      "hypothesis": [
+        "A guided connect-and-test-print checklist, with a 60-second walkthrough for the detected printer model, will increase first successful print conversion and shorten time to first successful print for new installs.",
+        "연결 → 테스트 인쇄 단계별 체크리스트(감지된 프린터 모델용 60초 안내 포함)가 신규 설치자의 첫 성공 인쇄 전환율을 높이고 첫 인쇄까지 소요 시간을 줄일 것이다."
+      ],
+      "test": [
+        "50/50 A/B on new installs, Android and iOS, 4 weeks or 2,000 users per arm; primary first successful print conversion, secondary time to first successful print; read by platform and printer model.",
+        "신규 설치 기준 50/50 A/B, 안드로이드·iOS, 4주 또는 군당 2,000명. 주지표 첫 성공 인쇄 전환율, 부지표 첫 인쇄까지 소요 시간, 플랫폼·프린터 모델별 판독."
+      ],
+      "kpi": [
+        "First successful print conversion; time to first successful print",
+        "첫 성공 인쇄 전환율, 첫 성공 인쇄까지 소요 시간"
+      ],
+      "guardrail": [
+        "print_failed rate, D7 retention and crash-free sessions must not worsen",
+        "인쇄 실패율·D7 재방문율·크래시 없는 세션 비중이 나빠지지 않아야 함"
+      ],
+      "evidence": {
+        "audit": [
+          "onboarding",
+          "first-print",
+          "tracking"
+        ],
+        "reviewTopics": [
+          "onboarding",
+          "reliability"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Transparent free-plan explainer at the paywall",
+        "페이월에서 무료 플랜 안내 명확화"
+      ],
+      "body": [
+        "Late-2025 to 2026 Play reviews describe limits appearing without warning: “after some 25+ print they declare it’s not free” (2026-05-21), “after three prints the app required an upgrade” (2026-03-17), “Entire app is paywalled now” (2025-11-24), while a developer reply states the free tier is “up to 7 entries in a receipt or all entries up to 3 times daily” (2026-08-17). One user “cannot see what the subscription actually adds” (2026-03-12). Pricing is the most common topic in the 54-review sample (16 reviews).",
+        "2025년 말부터 2026년까지 플레이 리뷰에는 경고 없이 한도가 생겼다는 글이 반복된다: “25번 넘게 찍고 나니 유료라고 알렸다”(2026-05-21), “3번 인쇄하자 업그레이드가 필수가 됐다”(2026-03-17), “이제 앱 전체가 유료벽이다”(2025-11-24). 개발자 답변은 무료 범위가 “영수증 항목 7개까지 또는 하루 3회”라고 설명한다(2026-08-17). “구독으로 무엇이 좋아지는지 모르겠다”(2026-03-12)는 글도 있다. 리뷰 표본 54건 중 가격이 최다 주제(16건)다."
+      ],
+      "hypothesis": [
+        "Showing a short “Free plan includes / Pro adds” explainer at the first limit hit, instead of a bare upgrade prompt, will raise paywall conversion and trial-to-paid without reducing first successful print conversion.",
+        "첫 한도 도달 시 업그레이드 안내만 보여주는 대신 “무료 플랜 포함 / Pro 추가” 안내를 먼저 보여주면 첫 성공 인쇄 전환율을 낮추지 않으면서 페이월 전환율과 체험→유료 전환을 높일 것이다."
+      ],
+      "test": [
+        "A/B on paywall view, 4 weeks or 1,000 paywall views per arm; primary paywall conversion, secondary purchase conversion and trial-to-paid; segmented by platform and country.",
+        "페이월 노출 기준 A/B, 4주 또는 군당 페이월 노출 1,000회. 주지표 페이월 전환율, 부지표 구매 전환율·체험→유료 전환, 플랫폼·국가별 세분화."
+      ],
+      "kpi": [
+        "Paywall conversion; purchase conversion; ARPU",
+        "페이월 전환율, 구매 전환율, ARPU"
+      ],
+      "guardrail": [
+        "first successful print conversion (stop on a drop of more than 2 points relative), refund requests and 1-star review share",
+        "첫 성공 인쇄 전환율(상대 2%p 이상 하락 시 중단), 환불 요청, 별 1개 리뷰 비중"
+      ],
+      "evidence": {
+        "audit": [
+          "paywall",
+          "pricing",
+          "tracking"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "trust",
+          "value"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Localized Pro offer and trial for Indonesia",
+        "인도네시아 현지화 Pro 제안·체험"
+      ],
+      "body": [
+        "Indonesia is the largest iOS market seen (3,876 ratings, 4.9 stars) and Indonesian iOS reviews from 2026 call Rp300k a month unreasonable for a printing app (2026-06-03), with another user paying 89k IDR a month (2026-08-30); an Indonesian Play review liked the templates but hit an upgrade after three prints (2026-03-17).",
+        "인도네시아는 확인된 가장 큰 iOS 시장(평점 3,876건, 4.9점)이며, 2026년 인도네시아 iOS 리뷰는 월 30만 루피아가 프린터 앱에 말이 안 된다고 말하고(2026-06-03) 다른 사용자는 월 8만 9천 루피아를 내고 있다(2026-08-30). 템플릿은 좋았지만 3번 인쇄 후 업그레이드를 요구받았다는 플레이 리뷰도 있다(2026-03-17)."
+      ],
+      "hypothesis": [
+        "A local-currency monthly or annual Pro offer with a 7-day trial and the price framed per month will raise purchase conversion and trial-to-paid among Indonesian users versus the current offer.",
+        "현지 통화 월·연간 Pro 제안과 7일 체험, 월 환산 가격 표시가 인도네시아 사용자의 구매 전환율과 체험→유료 전환을 현재 제안 대비 높일 것이다."
+      ],
+      "test": [
+        "Geo experiment: Indonesian users randomized 50/50 to the current versus the localized offer, 4 weeks; primary purchase conversion, secondary ARPU and trial-to-paid.",
+        "지역 실험: 인도네시아 사용자를 현재 제안 vs 현지화 제안에 50/50 무작위 배정, 4주. 주지표 구매 전환율, 부지표 ARPU·체험→유료 전환."
+      ],
+      "kpi": [
+        "Purchase conversion; ARPU; trial-to-paid conversion",
+        "구매 전환율, ARPU, 체험→유료 전환율"
+      ],
+      "guardrail": [
+        "refund rate and cancellation within 7 days must not rise; ARPU in other countries unchanged",
+        "환불율과 7일 내 해지가 늘지 않아야 하고 다른 국가의 ARPU는 그대로"
+      ],
+      "evidence": {
+        "audit": [
+          "pricing",
+          "localization"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "value"
+        ],
+        "pages": [],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Save-and-reprint nudge after the first print",
+        "첫 인쇄 후 저장·재인쇄 안내"
+      ],
+      "body": [
+        "Users praise the templates (“First impression was good thanks to helpful templates”), but manual-only backups made one user lose all custom receipts when changing devices (2026-11-27), and an iOS user asks how to move to a new device because there is no login/logout (2026-06-08). Value is the second most common topic in the 54-review sample (9 reviews).",
+        "사용자들은 템플릿을 칭찬하지만(“처음엔 템플릿 덕에 좋았다”) 백업이 수동이라 기기를 바꾸며 커스텀 영수증을 전부 잃은 사용자가 있고(2026-11-27), 로그인·로그아웃이 없어 새 기기로 옮기는 법을 묻는 iOS 사용자도 있다(2026-06-08). 가치는 리뷰 표본 54건 중 두 번째로 많은 주제(9건)다."
+      ],
+      "hypothesis": [
+        "Prompting users to save their template right after the first successful print and surfacing one-tap reprint on the home screen will increase users completing multiple prints within their first seven days and D7 retention.",
+        "첫 성공 인쇄 직후 템플릿 저장을 안내하고 홈 화면에 원탭 재인쇄를 노출하면 7일 내 여러 번 인쇄하는 사용자 비중과 D7 재방문율이 늘어날 것이다."
+      ],
+      "test": [
+        "50/50 A/B on new users, 4 weeks; primary share of users with two or more prints in the first 7 days, secondary D7 and D30 retention by cohort.",
+        "신규 사용자 50/50 A/B, 4주. 주지표 7일 내 2회 이상 인쇄 사용자 비중, 부지표 코호트별 D7·D30 재방문율."
+      ],
+      "kpi": [
+        "Users completing multiple prints within their first seven days; D7 and D30 retention",
+        "7일 내 다회 인쇄 사용자 비중, D7·D30 재방문율"
+      ],
+      "guardrail": [
+        "time to first successful print and first-print conversion must not drop; no rise in support queries",
+        "첫 성공 인쇄 소요 시간과 첫 인쇄 전환율이 떨어지지 않아야 하고 문의가 늘지 않아야 함"
+      ],
+      "evidence": {
+        "audit": [
+          "retention",
+          "backup"
+        ],
+        "reviewTopics": [
+          "value",
+          "reliability",
+          "other"
+        ],
+        "pages": [],
+        "keywords": 2,
+        "competitors": false,
+        "demand": false
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Referral prompt for integrators and heavy users",
+        "연동사·헤비 유저 대상 추천 안내"
+      ],
+      "body": [
+        "An order-management-system vendor reported letting its own customers use the app (2023-10-24), a Reddit thread in r/printers asks for a compatible app for a mini thermal printer, and brand autocomplete already shows “thermer apk”, “thermer mod apk” and “thermer pro apk”, a signal of demand outside store billing.",
+        "주문관리 시스템(OMS) 사업자가 자사 고객에게 이 앱을 쓰게 했다는 리뷰가 있고(2023-10-24), Reddit r/printers에는 미니 열전사 프린터용 호환 앱을 찾는 글이 있다. 브랜드 자동완성에는 이미 “thermer apk”, “thermer mod apk”, “thermer pro apk”가 나와 스토어 결제 밖의 수요를 보여준다."
+      ],
+      "hypothesis": [
+        "A “Share this template / recommend Thermer” action after the fifth successful print will generate referred installs that activate at or above the organic rate.",
+        "다섯 번째 성공 인쇄 뒤 “템플릿 공유 / Thermer 추천” 행동을 노출하면 오가닉과 같거나 그 이상으로 활성화되는 추천 설치가 발생할 것이다."
+      ],
+      "test": [
+        "50/50 A/B on the referral prompt, 4 weeks, Android first; measure referred installs per 1,000 active users and their first successful print conversion.",
+        "추천 안내 50/50 A/B, 4주, 안드로이드 우선. 활성 사용자 1,000명당 추천 설치 수와 그들의 첫 성공 인쇄 전환율을 측정."
+      ],
+      "kpi": [
+        "Referred installs per 1,000 active users; activation of referred users",
+        "활성 사용자 1,000명당 추천 설치 수, 추천 사용자의 활성화율"
+      ],
+      "guardrail": [
+        "D7 retention and paywall conversion of the exposed group must not drop",
+        "노출 집단의 D7 재방문율과 페이월 전환율이 떨어지지 않아야 함"
+      ],
+      "evidence": {
+        "audit": [
+          "referral"
+        ],
+        "reviewTopics": [
+          "support",
+          "value"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Cap interstitial ads to post-print moments",
+        "전면 광고를 인쇄 후 시점으로 제한"
+      ],
+      "body": [
+        "Free-tier ads are a leading complaint: “Long ads interrupt every tap while printing simple business receipts” (2025-04-21), “too much ads and the pro subscription are too expensive” (2026-11-25), and a paying iOS user still sees ads (2026-06-30). The Play listing shows “Contains ads · In-app purchases”.",
+        "무료 버전 광고는 대표적인 불만이다: “간단한 영수증을 뽑는 동안 탭마다 긴 광고가 끼어든다”(2025-04-21), “광고가 너무 많고 프로 구독료도 너무 비싸다”(2026-11-25), 결제한 iOS 사용자도 광고가 나온다(2026-06-30). 플레이 스토어에는 “광고 포함 · 앱 내 결제”로 표시된다."
+      ],
+      "hypothesis": [
+        "Showing interstitials only after a completed print, never during template editing, will raise first successful print conversion and D7 retention on the free tier without cutting ad revenue per DAU by more than 10%.",
+        "전면 광고를 인쇄 완료 후에만 노출하고 템플릿 편집 중에는 보여주지 않으면 무료 버전의 첫 성공 인쇄 전환율과 D7 재방문율이 오르고 DAU당 광고 수익은 10% 이하로만 줄어들 것이다."
+      ],
+      "test": [
+        "50/50 A/B on free-tier Android users, 4 weeks; primary first successful print conversion, secondary D7 retention and ad revenue per DAU.",
+        "무료 버전 안드로이드 사용자 50/50 A/B, 4주. 주지표 첫 성공 인쇄 전환율, 부지표 D7 재방문율과 DAU당 광고 수익."
+      ],
+      "kpi": [
+        "First successful print conversion; D7 retention",
+        "첫 성공 인쇄 전환율, D7 재방문율"
+      ],
+      "guardrail": [
+        "ad revenue per DAU and paywall conversion must stay within 10% of control",
+        "DAU당 광고 수익과 페이월 전환율이 대조군 대비 10% 이내 유지"
+      ],
+      "evidence": {
+        "audit": [
+          "ads",
+          "onboarding"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "other"
+        ],
+        "pages": [],
+        "keywords": 2,
+        "competitors": false,
+        "demand": false
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand (Thermer)",
+        "브랜드(Thermer)"
+      ],
+      "color": "#50627e",
+      "match": "thermer"
+    },
+    {
+      "id": "bluetooth-printer-app",
+      "name": [
+        "Bluetooth printer app",
+        "블루투스 프린터 앱"
+      ],
+      "color": "#7a4fa0",
+      "match": "bluetooth"
+    },
+    {
+      "id": "thermal-printer-app",
+      "name": [
+        "Thermal printer app",
+        "열전사 프린터 앱"
+      ],
+      "color": "#b5892e",
+      "match": "thermal"
+    },
+    {
+      "id": "receipt",
+      "name": [
+        "Receipt printing",
+        "영수증 인쇄"
+      ],
+      "color": "#c0504d",
+      "match": "receipt"
+    },
+    {
+      "id": "label",
+      "name": [
+        "Label printing",
+        "라벨 인쇄"
+      ],
+      "color": "#2f7f8f",
+      "match": "label"
+    },
+    {
+      "id": "free-mod-pc",
+      "name": [
+        "Free, mod and PC demand",
+        "무료·모드·PC 수요"
+      ],
+      "color": "#6b7a8c",
+      "match": "mod apk|\\bapk\\b|free|for pc|windows|download|for android|for iphone|ios|near me|best "
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#9aa5b1",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "bluetooth-printer-app",
+    "thermal-printer-app",
+    "receipt",
+    "label",
+    "free-mod-pc",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

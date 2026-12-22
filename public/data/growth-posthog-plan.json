@@ -1,0 +1,79 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://thermerapp.zohorecruit.in/jobs/careers/189941000001080001",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "app_open",
+      "App foregrounded; starts a session",
+      "client",
+      "platform,app_version,country,store"
+    ],
+    [
+      "printer_scan_started",
+      "User opens the printer connection screen",
+      "client",
+      "platform,entry_point,printer_brand"
+    ],
+    [
+      "printer_connected",
+      "A printer is successfully paired or connected",
+      "client",
+      "platform,connection_type,printer_model,minutes_since_install"
+    ],
+    [
+      "template_selected",
+      "User picks a receipt, label or OCR document template",
+      "client",
+      "template_type,template_id,source"
+    ],
+    [
+      "print_tapped",
+      "User taps the print button",
+      "client",
+      "template_type,printer_model,entry_count"
+    ],
+    [
+      "print_success",
+      "A print completes with output (printer acknowledgement or user confirmation)",
+      "client",
+      "template_type,printer_model,time_to_first_print_sec,prints_in_first_7d"
+    ],
+    [
+      "print_failed",
+      "A print attempt ends with an error or no output",
+      "client",
+      "error_code,printer_model,template_type"
+    ],
+    [
+      "reprint",
+      "User reprints a saved template",
+      "client",
+      "template_type,days_since_first_print,entry_point"
+    ],
+    [
+      "paywall_viewed",
+      "A free-tier limit or Pro upsell is shown",
+      "client",
+      "trigger,entry_count,prints_today,experiment_variant"
+    ],
+    [
+      "trial_started",
+      "A Pro free trial begins",
+      "server",
+      "offer_id,platform,country,paywall_trigger"
+    ],
+    [
+      "purchase_completed",
+      "Subscription purchase validated by the store",
+      "server",
+      "product_id,price,currency,platform,trial_used"
+    ],
+    [
+      "subscription_cancelled",
+      "Auto-renew is turned off or a refund is requested",
+      "server",
+      "platform,reason_code,tenure_days"
+    ]
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "collectedAt": "2026-12-21",
+  "period": "2025-03",
+  "source": "https://hypestat.com/info/thermerapp.com",
+  "crosscheck": "",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2025-02",
+      "visits": 1379,
+      "mom": 0
+    },
+    {
+      "period": "2025-03",
+      "visits": 1364,
+      "mom": -1.11
+    }
+  ],
+  "channels": [
+    [
+      "Search",
+      "검색",
+      77.76
+    ],
+    [
+      "Referrals",
+      "추천 링크",
+      22.24
+    ],
+    [
+      "Direct",
+      "직접 방문",
+      0
+    ],
+    [
+      "Social",
+      "소셜 미디어",
+      0
+    ],
+    [
+      "Email",
+      "이메일",
+      0
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      0
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      0
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ],
+    [
+      "Display",
+      "디스플레이",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "India",
+      "인도",
+      40.08
+    ],
+    [
+      "Indonesia",
+      "인도네시아",
+      31.07
+    ],
+    [
+      "Brazil",
+      "브라질",
+      28.84
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 61,
+    "pagesPerVisit": 1.01,
+    "bounceRate": 53.33
+  },
+  "funnelSource": "https://thermerapp.zohorecruit.in/jobs/careers/189941000001080001",
+  "terms": "https://www.thermerapp.com/myfiles/tosprivacy/ios_bluetooth_print_tos.html",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/thermerapp.com/overview/"
+  },
+  "targets": {
+    "visits": 1773,
+    "bounceRate": 45,
+    "referralAI": 28
+  },
+  "baselineVisits": 1364
+}
