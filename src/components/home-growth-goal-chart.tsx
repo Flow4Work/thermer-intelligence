@@ -5,16 +5,21 @@ type Month={period:string;visits:number};
 const compact=(value:number)=>Intl.NumberFormat('en-US',{notation:'compact',maximumFractionDigits:1}).format(value);
 const monthIndex=(period:string)=>{const [year,month]=period.split('-').map(Number);return year*12+month-1};
 const monthLabel=(index:number,ko:boolean)=>new Intl.DateTimeFormat(ko?'ko-KR':'en-US',{month:'short',timeZone:'UTC'}).format(new Date(Date.UTC(Math.floor(index/12),index%12,1)));
+const dayIndex=(period:string)=>{const [year,month,day]=period.split('-').map(Number);return Math.floor(Date.UTC(year,month-1,day||1)/86400000)};
+const dayLabel=(index:number,ko:boolean)=>new Intl.DateTimeFormat(ko?'ko-KR':'en-US',{month:'short',day:'numeric',timeZone:'UTC'}).format(new Date(index*86400000));
 
-export function GrowthGoalChart({months,target,targetLabel,goal,ko}:{months:Month[];target:number|null;targetLabel:string;goal:string;ko:boolean}){
+export function GrowthGoalChart({months,target,targetLabel,goal,ko,endPeriod,ariaLabel}:{months:Month[];target:number|null;targetLabel:string;goal:string;ko:boolean;endPeriod?:string;ariaLabel?:string}){
  const gradient=useId(),ref=useRef<HTMLDivElement>(null);
  const [{w,h},setSize]=useState({w:340,h:145});
  useEffect(()=>{const el=ref.current;if(!el)return;const ro=new ResizeObserver(([entry])=>{if(entry)setSize({w:Math.max(220,Math.round(entry.contentRect.width)),h:Math.max(120,Math.round(entry.contentRect.height))})});ro.observe(el);return()=>ro.disconnect()},[]);
  const t=(en:string,kr:string)=>ko?kr:en;
+ const daily=months.some(m=>/^\d{4}-\d{2}-\d{2}$/.test(m.period));
+ const pIndex=(period:string)=>daily?dayIndex(period):monthIndex(period);
+ const pLabel=(value:number)=>daily?dayLabel(value,ko):monthLabel(value,ko);
  const history=months.filter(m=>Number.isFinite(m.visits)&&m.visits>=0).sort((a,b)=>a.period.localeCompare(b.period));
  const last=history.at(-1),measured=target!==null&&!!last;
- const firstIndex=history.length?monthIndex(history[0].period):0,lastIndex=last?monthIndex(last.period):0;
- const endIndex=Math.max(monthIndex('2027-01'),lastIndex+1);
+ const firstIndex=history.length?pIndex(history[0].period):0,lastIndex=last?pIndex(last.period):0;
+ const endIndex=Math.max(pIndex(endPeriod||(daily?'2027-01-01':'2027-01')),lastIndex+1);
  const startIndex=measured?firstIndex:0;
  const span=measured?Math.max(1,endIndex-startIndex):3;
  const left=Math.max(36,Math.round(w*.11)),right=w-Math.max(14,Math.round(w*.06));
@@ -26,7 +31,7 @@ export function GrowthGoalChart({months,target,targetLabel,goal,ko}:{months:Mont
  const lo=measured?Math.max(0,Math.floor(min/step)*step):0;
  const hi=measured?Math.max(lo+step,Math.ceil(max/step)*step):1;
  const y=(v:number)=>bottom-(v-lo)/(hi-lo)*(bottom-top);
- const points=history.map(m=>({x:x(monthIndex(m.period)),y:y(m.visits),m}));
+ const points=history.map(m=>({x:x(pIndex(m.period)),y:y(m.visits),m}));
  const current=points.at(-1),goalY=measured?y(target!):top+10;
  const curve=(a:{x:number;y:number},b:{x:number;y:number})=>{const dx=(b.x-a.x)*.42;return ` C ${a.x+dx} ${a.y}, ${b.x-dx} ${b.y}, ${b.x} ${b.y}`};
  const actual=points.length>1?'M '+points[0].x+' '+points[0].y+points.slice(1).map((p,i)=>curve(points[i],p)).join(''):'';
@@ -34,7 +39,7 @@ export function GrowthGoalChart({months,target,targetLabel,goal,ko}:{months:Mont
  const ticks=measured?Array.from({length:Math.round((hi-lo)/step)+1},(_,i)=>lo+i*step):[];
  const dates=measured?Array.from({length:span+1},(_,i)=>startIndex+i).filter((_,i)=>span<=6||i===0||i===span||i%Math.ceil(span/5)===0):[];
  return <div ref={ref} className={s.goalChart} data-goal-chart data-measured={measured}>
-  <svg viewBox={`0 0 ${w} ${h}`} role="img" aria-label={measured?t('Monthly traffic estimates and proposed January target','월별 트래픽 추정치와 1월 제안 목표'):t('Proposed relative target; baseline not measured','제안 상대 목표, 기준값 미측정')}>
+  <svg viewBox={`0 0 ${w} ${h}`} role="img" aria-label={ariaLabel||(measured?t('Monthly traffic estimates and proposed January target','월별 트래픽 추정치와 1월 제안 목표'):t('Proposed relative target; baseline not measured','제안 상대 목표, 기준값 미측정'))}>
    <defs><linearGradient id={gradient} x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stopColor="#4c91ff" stopOpacity=".29"/><stop offset="100%" stopColor="#4c91ff" stopOpacity="0"/></linearGradient></defs>
    {measured?ticks.map(v=><g key={v}>{Math.abs(y(v)-goalY)>12&&<text x={left-8} y={y(v)+3} textAnchor="end" className={s.goalAxis}>{compact(v)}</text>}{v!==target&&<line x1={left} x2={right} y1={y(v)} y2={y(v)} className={s.goalGrid}/>}</g>):[.5,1].map(v=><line key={v} x1={left} x2={right} y1={top+(bottom-top)*v} y2={top+(bottom-top)*v} className={s.goalGrid}/>)}
    <line x1={left} x2={right} y1={goalY} y2={goalY} className={s.goalTargetLine}/>
@@ -47,7 +52,7 @@ export function GrowthGoalChart({months,target,targetLabel,goal,ko}:{months:Mont
     {points.map((p,i)=><circle key={p.m.period} cx={p.x} cy={p.y} r={i===points.length-1?3.6:2.6} className={i===points.length-1?s.goalCurrentDot:s.goalHistoryDot}><title>{p.m.period}: {p.m.visits.toLocaleString('en-US')}</title></circle>)}
     <circle cx={goalX} cy={goalY} r="3.5" className={s.goalTargetDot}><title>{t('Proposed target','제안 목표')}: {target!.toLocaleString('en-US')}</title></circle>
 
-    {dates.map(i=><text key={i} x={x(i)} y={h-6} textAnchor="middle" className={s.goalAxis}>{monthLabel(i,ko)}</text>)}
+    {dates.map(i=><text key={i} x={x(i)} y={h-6} textAnchor="middle" className={s.goalAxis}>{pLabel(i)}</text>)}
    </>:<>
     <circle cx={goalX} cy={goalY} r="3.4" className={s.goalTargetDot}/>
     <text x={left} y={bottom-15} className={s.goalAxis}>{t('Awaiting baseline','기준값 수집 대기')}</text>

@@ -12,6 +12,8 @@ import snapshot from '../../public/data/growth-performance.json';
 import audit from '../../public/data/growth-product-audit.json';
 import bench from '../../public/data/growth-competitor-benchmark.json';
 import reviewSnap from '../../public/data/growth-review-snapshot.json';
+import storeTrend from '../../public/data/growth-store-trend.json';
+import {GrowthGoalChart} from './home-growth-goal-chart';
 export {Activity} from './home-activity';
 const fmt=(n:number)=>Intl.NumberFormat('en-US',{notation:'compact',maximumFractionDigits:1}).format(n);
 export function Home(){
@@ -47,16 +49,26 @@ export function Home(){
  const iosTopRating=Number(iosTopRow.rating)||iosRating;
  const reviewTotal=((reviewSnap as any).reviews||[]).length;
  const lowStarCount=((reviewSnap as any).reviews||[]).filter((r:any)=>Number(r.rating)<=2).length;
+ const trend:any=storeTrend;
+ const trendInstalls=Number(trend.installs)||playInstalls;
+ const trendSeries:any[]=(trend.series||[]).map((row:any)=>({period:String(row.period),visits:Number(row.installs)}));
+ const trendTarget=Number(trend.target?.installs)||null;
+ const trendTargetLabel=String(trend.target?.label||'');
+ const trendGoal=String(trend.target?.goal||'');
+ const trendEnd=String(trend.target?.endPeriod||'');
+ const trendFloor=Number(trend.tierFloor)||0;
+ const trendProgress=trendTarget&&trendTarget>trendFloor?Math.max(0,Math.min(100,(trendInstalls-trendFloor)/(trendTarget-trendFloor)*100)):0;
+ const trendSource=String(trend.sourceUrl||playRow.url||'#');
  const slideTitles=[t('Google Play installs','구글 플레이 설치'),t('Store rating','스토어 평점'),t('Rating distribution','평점 분포')];
- const slideSource=[playRow.url||'#',playRow.url||'#',playRow.url||'#'];
+ const slideSource=[trendSource,playRow.url||'#',playRow.url||'#'];
  const slide=slideTitles[active];
  return <div className={shared.home+' '+s.home} data-overview-shell>
  <header className={s.heading}><h1>{t('Growth overview','성장 개요')}</h1></header>
  <div className={s.top} data-overview-grid>
-  <section className={s.card} data-growth-summary><div className={s.head}><h2>{t('Google Play installs','구글 플레이 설치')}</h2><div className={s.summaryMeta}><a className={s.summarySource} href={playRow.url||'#'} target="_blank" rel="noreferrer">Google Play</a><a className={s.period} href={playRow.url||'#'} target="_blank" rel="noreferrer" title={t('Google Play listing','구글 플레이 목록')}>{String(playRow.period||'2026-12').replace('-','.')}</a></div></div>
-   <div className={s.hero}>{fmt(playInstalls)}</div>
+  <section className={s.card} data-growth-summary><div className={s.head}><h2>{t('Google Play installs','구글 플레이 설치')}</h2><div className={s.summaryMeta}><a className={s.summarySource} href={trendSource} target="_blank" rel="noreferrer" title={t('Chrome-Stats install estimate for the Google Play listing; Google Play itself shows the 5M+ tier','구글 플레이 목록의 설치 추정치(크롬스탯). 구글 플레이는 5M+ 구간만 표시')}>{ko?'크롬스탯':String(trend.source||'Chrome-Stats')}</a><a className={s.period} href={trendSource} target="_blank" rel="noreferrer" title={t('Install estimate collected 2026-12-22','2026-12-22 수집 설치 추정치')}>{String(trend.checkedAt||'2026-12-22').slice(0,7).replace('-','.')}</a></div></div>
+   <div className={s.hero}>{fmt(trendInstalls)}</div>
    <p className={s.delta}>{playRating.toFixed(1)} <span>{t('Google Play rating','구글 플레이 평점')} · {playRow.reviewsLabel||'—'} {t('reviews','리뷰')}</span></p>
-   <div className={s.visitComparison}><div className={s.progress}><i style={{width:'50%'}}/></div><div className={s.visitScale}><span>0</span><span>10M+</span></div></div>
+   <div className={s.visitComparison} title={t('Bar runs from the Google Play tier (5M+) to the 6M target; the Chrome-Stats estimate sits at '+fmt(trendInstalls),'막대는 구글 플레이 구간(5M+)에서 목표 6M까지이며, 크롬스탯 추정치 '+fmt(trendInstalls)+'의 위치입니다')}><div className={s.progress}><i style={{width:trendProgress+'%'}}/></div><div className={s.visitScale}><span>{playRow.installsLabel||'5M+'}</span><span>{t('Target ','목표 ')+trendTargetLabel}</span></div></div>
    <div className={s.metrics}><div title={t('Company claim on the careers page','커리어 페이지의 회사 주장')}><span>{t('Downloads (company claim)','다운로드 (회사 주장)')}</span><strong>{fmt(audit.registeredUsers)}</strong></div><div title={t('US App Store rating','미국 앱스토어 평점')}><span>{t('App Store rating','앱스토어 평점')}</span><strong>{iosRating.toFixed(1)}</strong></div></div>
   </section>
   <section className={s.card} data-acquisition-mix>
@@ -68,10 +80,10 @@ export function Home(){
     <div className={s.channelTotal}><span>{t('Total','전체')}</span><strong>{Number(ratingTotal.toFixed(1))}%</strong></div>
   </section>
   <section className={s.pattern+' '+s.kpiGoal} data-growth-pattern aria-label={t('Store metrics','스토어 지표')}>
-   <div className={s.patternHead}><span className={s.kpiTitleGroup}><h2>{slide}</h2>{active===0&&<a className={s.kpiSourceTiny} href={slideSource[0]} target="_blank" rel="noreferrer">{t('Google Play','구글 플레이')}</a>}</span><div><button aria-label={t('Previous insight','이전 지표')} onClick={()=>setActive(v=>(v+2)%3)}><ChevronLeft size={14}/></button><span>{active+1} / 3</span><button aria-label={t('Next insight','다음 지표')} onClick={()=>setActive(v=>(v+1)%3)}><ChevronRight size={14}/></button></div></div>
+   <div className={s.patternHead}><span className={s.kpiTitleGroup}><h2>{slide}</h2>{active===0&&<a className={s.kpiSourceTiny} href={slideSource[0]} target="_blank" rel="noreferrer" title={t('Chrome-Stats install estimate; Google Play shows the 5M+ tier','크롬스탯 설치 추정치. 구글 플레이는 5M+ 구간만 표시')}>{t('Chrome-Stats','크롬스탯')}</a>}</span><div><button aria-label={t('Previous insight','이전 지표')} onClick={()=>setActive(v=>(v+2)%3)}><ChevronLeft size={14}/></button><span>{active+1} / 3</span><button aria-label={t('Next insight','다음 지표')} onClick={()=>setActive(v=>(v+1)%3)}><ChevronRight size={14}/></button></div></div>
    {active===0?<>
-     <div className={s.kpiHeadline}><div className={s.kpiValue} aria-live="polite">{fmt(playInstalls)}</div></div>
-     <div className={s.visitComparison}><div className={s.progress}><i style={{width:'50%'}}/></div><div className={s.visitScale}><span>0</span><span>10M+</span></div></div>
+     <div className={s.kpiHeadline}><div className={s.kpiValue} aria-live="polite">{fmt(trendInstalls)}</div></div>
+     <GrowthGoalChart months={trendSeries} target={trendTarget} targetLabel={trendTargetLabel} goal={trendGoal} ko={ko} endPeriod={trendEnd} ariaLabel={t('Daily Google Play install estimate from Chrome-Stats with a proposed target','크롬스탯 일별 구글 플레이 설치 추정치와 제안 목표')}/>
     </>:active===1?
     <div className={s.bounceCompare} data-store-rating>
      <div className={s.compareRing}>

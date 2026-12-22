@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-22",
+  "source": "Chrome-Stats",
+  "sourceUrl": "https://chrome-stats.com/d/mate.bluetoothprint/trends",
+  "overviewUrl": "https://chrome-stats.com/d/mate.bluetoothprint",
+  "listingUrl": "https://play.google.com/store/apps/details?id=mate.bluetoothprint&hl=en&gl=US",
+  "kind": "third-party estimate",
+  "note": "Chrome-Stats daily install estimate for Google Play app mate.bluetoothprint (Android). It is a third-party model, not Google analytics: Google Play only shows an install tier (5M+). Chrome-Stats also reports average rating 4.14 and 40,805 ratings on 2026-12-22, in line with the Play listing (4.1, 40.8K).",
+  "installs": 5794526,
+  "installsLabel": "5.8M",
+  "tierFloor": 5000000,
+  "dayChange": 2421,
+  "weekChange": 19429,
+  "series": [
+    { "period": "2026-12-15", "installs": 5775097 },
+    { "period": "2026-12-16", "installs": 5777792 },
+    { "period": "2026-12-17", "installs": 5780784 },
+    { "period": "2026-12-18", "installs": 5783756 },
+    { "period": "2026-12-19", "installs": 5786614 },
+    { "period": "2026-12-20", "installs": 5789387 },
+    { "period": "2026-12-21", "installs": 5792105 },
+    { "period": "2026-12-22", "installs": 5794526 }
+  ],
+  "target": {
+    "installs": 6000000,
+    "label": "6M",
+    "goal": "+3.5%",
+    "endPeriod": "2027-03-08",
+    "note": "205,474 installs from 5,794,526 is 10.6 weeks at the 2026-12-15..22 Chrome-Stats pace of 19,429 installs per week, so 6M lands around 2027-03-08."
+  }
+}
