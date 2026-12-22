@@ -51,7 +51,7 @@ export function Home(){
  const lowStarCount=((reviewSnap as any).reviews||[]).filter((r:any)=>Number(r.rating)<=2).length;
  const trend:any=storeTrend;
  const trendInstalls=Number(trend.installs)||playInstalls;
- const trendSeries:any[]=(trend.series||[]).map((row:any)=>({period:String(row.period),visits:Number(row.installs)}));
+ const trendSeries:any[]=[...(trend.history||[]),...(trend.series||[])].map((row:any)=>({period:String(row.period),visits:Number(row.installs)}));
  const trendTarget=Number(trend.target?.installs)||null;
  const trendTargetLabel=String(trend.target?.label||'');
  const trendGoal=String(trend.target?.goal||'');
