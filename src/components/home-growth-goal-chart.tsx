@@ -49,8 +49,8 @@ export function GrowthGoalChart({months,target,targetLabel,goal,ko,endPeriod,ari
     {actual&&<path d={actual} className={s.goalActual}/>}
     <line x1={current.x} x2={current.x} y1={current.y} y2={bottom} className={s.goalCurrentGuide}/>
     <path d={`M ${current.x} ${current.y}`+curve(current,{x:goalX,y:goalY})} className={s.goalForecast}><title>{t('Planned path, not a statistical forecast','목표까지의 계획 경로이며 통계 예측값이 아님')}</title></path>
-    {points.map((p,i)=><circle key={p.m.period} cx={p.x} cy={p.y} r={i===points.length-1?3.6:2.6} className={i===points.length-1?s.goalCurrentDot:s.goalHistoryDot}><title>{p.m.period}: {p.m.visits.toLocaleString('en-US')}</title></circle>)}
-    <circle cx={goalX} cy={goalY} r="3.5" className={s.goalTargetDot}><title>{t('Proposed target','제안 목표')}: {target!.toLocaleString('en-US')}</title></circle>
+    {points.map((p,i)=><circle key={p.m.period} cx={p.x} cy={p.y} r={i===points.length-1?3.6:2.6} className={i===points.length-1?s.goalCurrentDot:s.goalHistoryDot}><title>{p.m.period+': '+p.m.visits.toLocaleString('en-US')}</title></circle>)}
+    <circle cx={goalX} cy={goalY} r="3.5" className={s.goalTargetDot}><title>{t('Proposed target','제안 목표')+': '+target!.toLocaleString('en-US')}</title></circle>
 
     {dates.map(i=><text key={i} x={x(i)} y={h-6} textAnchor="middle" className={s.goalAxis}>{pLabel(i)}</text>)}
    </>:<>

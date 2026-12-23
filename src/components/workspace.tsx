@@ -55,20 +55,21 @@ function Login({lang,setLang,token,onSuccess}:{lang:Lang;setLang:(l:Lang)=>void;
    </form>{local&&!token&&<Button onClick={()=>signIn(true)} disabled={working}>{t(lang,'Continue as local owner')}</Button>}
   </section></main>;
 }
-export default function Workspace(){
+const LANG_COOKIE='thermer-language';
+export default function Workspace({initialLang='en',initialWorkspace=null,needsSession=true,initialError=''}:{initialLang?:Lang;initialWorkspace?:WorkspaceData|null;needsSession?:boolean;initialError?:string}){
  const router=useRouter();
  const pathname=usePathname()||'/';
  const [section,part]=pathname.split('/').filter(Boolean);
  useEffect(()=>{if(section==='settings')router.replace('/');},[section,router]);
  const isPublic=section==='shared', isJoining=section==='join';
- const [lang,setLanguage]=useState<Lang>('en'),[data,setData]=useState<WorkspaceData|null>(null),[error,setError]=useState(''),[modal,setModal]=useState<Modal|null>(null),[mobile,setMobile]=useState(false),[notice,setNotice]=useState('');
+ const [lang,setLanguage]=useState<Lang>(initialLang),[data,setData]=useState<WorkspaceData|null>(initialWorkspace),[error,setError]=useState(initialError),[modal,setModal]=useState<Modal|null>(null),[mobile,setMobile]=useState(false),[notice,setNotice]=useState('');
  const [researchExpanded,setResearchExpanded]=useState<{path:string;open:boolean}|null>(null);
  const researchActive=section==='market-research';
  const researchOpen=researchExpanded?.path===pathname?researchExpanded.open:researchActive;
  const [theme,setTheme]=useState<'light'|'dark'>('light');
  useEffect(()=>{const timer=window.setTimeout(()=>{const next=localStorage.getItem('thermer-theme')==='dark'?'dark':'light';setTheme(next);document.documentElement.dataset.theme=next;},0);return()=>window.clearTimeout(timer);},[]);
  const toggleTheme=()=>{const next=theme==='light'?'dark':'light';setTheme(next);document.documentElement.dataset.theme=next;localStorage.setItem('thermer-theme',next);};
- const changeLang=useCallback((next:Lang)=>{setLanguage(next);document.documentElement.lang=next;localStorage.setItem('thermer-language',next);},[]);
+ const changeLang=useCallback((next:Lang)=>{setLanguage(next);document.documentElement.lang=next;localStorage.setItem('thermer-language',next);document.cookie=LANG_COOKIE+'='+next+';path=/;max-age=31536000;samesite=lax';},[]);
  const bootstrap=useCallback(()=>{
   setError('');
   if(cachedWorkspace){setData(cachedWorkspace);if(Date.now()-cachedAt<30000)return;}
@@ -76,11 +77,20 @@ export default function Workspace(){
  },[]);
  useEffect(()=>{
   const flag=new URLSearchParams(location.search).get('lang');
-  const stored=localStorage.getItem('thermer-language');
-  const next=isPublic&&flag?(flag==='ko'?'ko':'en'):(stored==='ko'?'ko':'en');
-  const first=window.setTimeout(()=>{setLanguage(next);document.documentElement.lang=next;if(!isPublic&&!isJoining)bootstrap();},0);
+  const first=window.setTimeout(()=>{
+   let stored:string|null=null;
+   try {stored=localStorage.getItem(LANG_COOKIE);} catch {}
+   const next=isPublic&&flag?(flag==='ko'?'ko':'en'):(stored==='ko'||stored==='en'?stored:initialLang);
+   setLanguage(next);document.documentElement.lang=next;
+   if(!isPublic&&next!==initialLang)document.cookie=LANG_COOKIE+'='+next+';path=/;max-age=31536000;samesite=lax';
+  },0);
   return()=>window.clearTimeout(first);
- },[bootstrap,isPublic,isJoining]);
+ },[initialLang,isPublic]);
+ useEffect(()=>{
+  if(isPublic||isJoining||initialError)return;
+  if(!initialWorkspace){bootstrap();return;}
+  if(needsSession)void request('/api/workspace?view=session').catch(()=>bootstrap());
+ },[bootstrap,initialWorkspace,needsSession,initialError,isPublic,isJoining]);
 
  useEffect(()=>{if(!notice)return;const timer=setTimeout(()=>setNotice(''),4000);return()=>clearTimeout(timer);},[notice]);
  const mutate=async(body:Record<string,unknown>|FormData)=>{
@@ -96,7 +106,6 @@ export default function Workspace(){
  };
  if(isPublic)return <PublicReport token={part||''} lang={lang} setLang={changeLang}/>;
  if(isJoining||error==='signInRequired')return <Login lang={lang} setLang={changeLang} token={isJoining?part:undefined} onSuccess={()=>{resetWorkspace();if(isJoining)router.push('/');else bootstrap();}}/>;
- if(error)return <main className="standalone"><Empty icon={CircleAlert} title={t(lang,error)}><Button onClick={bootstrap}>{t(lang,'Retry')}</Button></Empty></main>;
  const nav=navItems.find(([url])=>url==='/'+(section||'')), current=nav?.[1]||'Settings';
  const canEdit=data?.actor.role==='Owner'||data?.actor.role==='Editor';
  const canReview=data?.actor.role==='Owner'||data?.actor.role==='Reviewer';
@@ -115,7 +124,7 @@ export default function Workspace(){
   </aside>
   <div className="workspace-body">
    <div className="mobile-topbar"><IconButton icon={Menu} label={t(lang,'Menu')} onClick={()=>setMobile(true)}/></div>
-   {context?<Context.Provider value={context}><main className="page-content">
+   {error?<main className="page-content"><Empty icon={CircleAlert} title={t(lang,error)}><Button onClick={bootstrap}>{t(lang,'Retry')}</Button></Empty></main>:context?<Context.Provider value={context}><main className="page-content" data-workspace-ready>
     {!section?<Home/>:section==='creator-scout'?<Creators key={section} tab={part} market="international"/>:section==='market-research'?<GrowthResearch key={part||'search'} tab={part}/>:section==='plan'?<StrategyAgent/>:section==='settings'?<Home/>:<Empty icon={CircleAlert} title={t(lang,'notFound')}/>}
    </main>{modal&&<ModalView modal={modal}/>}</Context.Provider>:<main className="page-content"><WorkspaceSkeleton section={section} part={part} lang={lang}/></main>}
   </div>

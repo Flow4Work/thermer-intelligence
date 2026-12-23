@@ -8,7 +8,9 @@ let researchStartedAt: string | undefined;
 export async function GET(request:Request) {
  try {
   const actor=await bootstrap(request);
-  const body=new URL(request.url).searchParams.get('view')==='agent-flow'
+  const view=new URL(request.url).searchParams.get('view');
+  if(view==='session')return Response.json({ok:true},{headers:{'Cache-Control':'private, no-store'}});
+  const body=view==='agent-flow'
    ? { runs: latestAgentRuns(), researchStartedAt }
    : getWorkspace(actor);
   return Response.json(body,{headers:{'Cache-Control':'private, no-store'}});

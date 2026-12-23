@@ -68,8 +68,11 @@ function campaignOf(id:string):string {
  if(!entry) return '';
  return entry.kind==='campaign' ? entry.id : entry.parent && entry.parent!==id ? campaignOf(entry.parent) : '';
 }
+export function isLocalHost(hostname:string) {
+ return process.env.NODE_ENV==='development' && !process.env.VERCEL && process.env.INTEL_LOCAL_OWNER==='1' && ['localhost','127.0.0.1','[::1]'].includes(hostname);
+}
 export function isLocal(request:Request) {
- return process.env.NODE_ENV==='development' && !process.env.VERCEL && process.env.INTEL_LOCAL_OWNER==='1' && ['localhost','127.0.0.1','[::1]'].includes(new URL(request.url).hostname);
+ return isLocalHost(new URL(request.url).hostname);
 }
 /* Public portfolio deployment: visitors get a read-only Viewer session instead of an access-code prompt. */
 export function isPublicDemo() {
@@ -86,13 +89,21 @@ export function getActor(secret?:string):Actor|undefined {
  const member=session && find(session.member);
  if(member?.kind==='member' && roles.includes(member.fields.role)) return { id:member.id,name:member.fields.name,role:member.fields.role as Role };
 }
+function defaultMember(role:'Owner'|'Viewer') {
+ const members=db().prepare("SELECT * FROM entries WHERE kind='member' AND deleted=0 ORDER BY created DESC,rowid DESC").all() as DbRow[];
+ return members.map(decode).find(member=>member.fields.role===role);
+}
+export function getDefaultActor(role:'Owner'|'Viewer'):Actor|undefined {
+ const member=defaultMember(role);
+ if(member)return {id:member.id,name:member.fields.name,role};
+}
 export function access({token='',name='',local=false,viewer=false}:{token?:string;name?:string;local?:boolean;viewer?:boolean}) {
  return transaction(()=>{
-  let member=all().find(e=>e.kind==='member'&&e.fields.role==='Owner');
+  let member=defaultMember('Owner');
   const admin=process.env.INTEL_OWNER_KEY;
   const validAdmin=!!admin && timingSafeEqual(Buffer.from(digest(admin)),Buffer.from(digest(token)));
   if(viewer) {
-   member=all().find(e=>e.kind==='member'&&e.fields.role==='Viewer') || find(write('member','',{name:'Portfolio viewer',role:'Viewer'}));
+   member=defaultMember('Viewer') || find(write('member','',{name:'Portfolio viewer',role:'Viewer'}));
   } else if(local || validAdmin) {
    if(!member) {
     const id=write('member','',{name:name.trim().slice(0,100)||'Workspace owner',role:'Owner'});
